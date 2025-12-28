@@ -1,0 +1,30 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.conteneur{
+    display: flex;
+   flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: chartreuse;
+    padding: 40px;
+    border-radius: 10px;
+}
+input{
+    border:none;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: bisque;
+}
+button{
+    border: none;
+    padding: 10px;
+    background-color:white ;
+    color:chartreuse ;
+    border-radius: 10px;
+}
