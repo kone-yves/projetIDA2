@@ -28,3 +28,8 @@ button{
 button:hover{
     background-color: chartreuse;
 }
+
+/* ---------- Responsive ---------- */
+.zero{ font-size: clamp(28px, 10vw, 56px); }
+.container{ position: fixed; right: 16px; bottom: 16px; }
+button{ min-width: 48px; min-height: 48px; font-size: 18px; }

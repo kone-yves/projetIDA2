@@ -27,3 +27,7 @@ button{
     background-color:green;
     border: 2px solid white;
 }
+
+/* ---------- Responsive ---------- */
+.container{ flex-wrap: wrap; min-height: 100vh; height: auto; padding: 16px; gap: clamp(20px, 6vw, 30px); }
+button{ width: 56px; height: 56px; }
